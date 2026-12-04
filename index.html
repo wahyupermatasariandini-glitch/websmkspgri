@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda - SMKS PGRI 2 GENENG</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased selection:bg-blue-500 selection:text-white">
+    <div id="canvas-container"></div>
+
+    <!-- Navbar (Menu Login diposisikan rapi di sebelah Jadwal Storing) -->
+    <nav class="fixed top-0 left-0 w-full z-50 glass-card border-b border-blue-900/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-600 to-cyan-400 flex items-center justify-center glow-box">
+                        <i class="fa-solid fa-graduation-cap text-white text-xl"></i>
+                    </div>
+                    <div>
+                        <span class="text-xl font-bold tracking-wider text-white">SMKS PGRI 2</span>
+                        <span class="block text-xs text-blue-400 font-medium">GENENG</span>
+                    </div>
+                </div>
+                <!-- Menu Kanan Desktop -->
+                <div class="hidden lg:flex items-center space-x-4">
+                    <a href="index.html" class="text-sm font-medium text-blue-400">Beranda</a>
+                    <a href="jurusan.html" class="text-sm font-medium hover:text-blue-400 transition-colors">Jurusan</a>
+                    <a href="shop.html" class="text-sm font-medium hover:text-blue-400 transition-colors">Shop</a>
+                    <a href="jadwal.html" class="text-sm font-medium hover:text-blue-400 transition-colors">Jadwal Storing</a>
+                    <a href="login.html" class="px-3 py-1.5 rounded-lg bg-cyan-600/30 hover:bg-cyan-600 text-cyan-300 hover:text-white text-xs font-semibold transition-all border border-cyan-500/30">
+                        Login
+                    </a>
+                </div>
+                <!-- Tombol Hamburger Mobile -->
+                <div class="lg:hidden flex items-center">
+                    <button id="menu-btn" class="text-white focus:outline-none"><i class="fa-solid fa-bars text-2xl"></i></button>
+                </div>
+            </div>
+        </div>
+        <!-- Menu Mobile -->
+        <div id="mobile-menu" class="hidden lg:hidden glass-card px-4 pt-2 pb-6 space-y-3">
+            <a href="index.html" class="block py-2 text-sm font-medium text-blue-400">Beranda</a>
+            <a href="jurusan.html" class="block py-2 text-sm font-medium hover:text-blue-400">Jurusan</a>
+            <a href="shop.html" class="block py-2 text-sm font-medium hover:text-blue-400">Shop</a>
+            <a href="jadwal.html" class="block py-2 text-sm font-medium hover:text-blue-400">Jadwal Storing</a>
+            <a href="login.html" class="block py-2 text-sm font-semibold text-cyan-400">Login</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="min-h-screen flex items-center justify-center relative pt-20 px-4">
+        <div class="max-w-5xl mx-auto text-center z-10">
+            <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight text-white mb-6">
+                Selamat Datang di <br><span class="bg-gradient-to-r from-blue-400 via-cyan-300 to-blue-600 bg-clip-text text-transparent glow-text">SMKS PGRI 2 NGAWI</span>
+            </h1>
+            <p class="max-w-2xl mx-auto text-slate-300 mb-10">Mencetak generasi cerdas, terampil, dan siap bersaing di dunia industri global.</p>
+        </div>
+    </section>
+
+    <!-- Visi Misi -->
+    <section class="py-20 px-4 relative z-10">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="glass-card rounded-2xl p-8 border border-blue-500/20">
+                <h3 class="text-2xl font-bold text-white mb-4"><i class="fa-solid fa-eye text-blue-400 mr-2"></i> Visi</h3>
+                <p class="text-slate-300">"Mewujudkan peserta didik yang kompeten, berkarakter, inovatif, berprestasi, dan berjiwa wirausaha untuk berdaya saing dalam kebekerjaan dan pengembangan ekonomi lokal."</p>
+            </div>
+            <div class="glass-card rounded-2xl p-8 border border-blue-500/20">
+                <h3 class="text-2xl font-bold text-white mb-4"><i class="fa-solid fa-bullseye text-blue-400 mr-2"></i> Misi</h3>
+                <ul class="space-y-2 text-slate-300 text-sm">
+                    <li><i class="fa-solid fa-check text-blue-400 mr-2"></i> Menanamkan nilai-nilai Ketuhanan dan moral peserta didik yang jujur, bertanggung jawab, dan profesional.</li>
+                    <li><i class="fa-solid fa-check text-blue-400 mr-2"></i>Menerapkan standar kompetensi Link and Match yang relevan dengan kebutuhan industri untuk memastikan kesiapan kerja dan daya saing lulusan.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ekstrakurikuler -->
+    <section class="py-20 px-4 relative z-10 bg-slate-950/40">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-bold text-white text-center mb-12">Ekstrakurikuler Unggulan</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                <div class="glass-card p-6 rounded-2xl text-center"><i class="fa-solid fa-shield-halved text-3xl text-blue-400 mb-3"></i><h4 class="text-xl font-bold text-white">Pramuka</h4></div>
+                <div class="glass-card p-6 rounded-2xl text-center"><i class="fa-solid fa-laptop-code text-3xl text-blue-400 mb-3"></i><h4 class="text-xl font-bold text-white">IT Club / Coding</h4></div>
+                <div class="glass-card p-6 rounded-2xl text-center"><i class="fa-solid fa-futbol text-3xl text-blue-400 mb-3"></i><h4 class="text-xl font-bold text-white">Futsal & Olahraga</h4></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Script Utama -->
+    <script src="script.js"></script>
+</body>
+</html>
